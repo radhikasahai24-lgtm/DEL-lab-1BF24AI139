@@ -1,0 +1,9 @@
+Execution Device: cpu
+Vocabulary=12002 | Train=12000 | Test=2000
+[Mean-Pool Baseline          ] Params: 772,548 | Clean Acc: 0.8500 | Spelling-Error Acc: 0.8375
+[Multi-Kernel 1D CNN         ] Params: 818,244 | Clean Acc: 0.8380 | Spelling-Error Acc: 0.8330
+[Multi-Kernel CNN + Noise Aug] Params: 818,244 | Clean Acc: 0.8560 | Spelling-Error Acc: 0.8465
+
+[Ablation Summary]
+  Multi-Kernel CNN vs Mean-Pool (Clean): -1.20%
+  Noise Aug gain on Spelling Errors    : +1.35%

@@ -1,0 +1,15 @@
+Execution Device: cpu
+[GD Variants] Final MSE -> Full-Batch=0.03408, Stochastic=0.03448, Mini-Batch=0.03360
+[Optimizer] SGD+Nesterov (Const)     | Val Acc: 0.8345 | Val Loss: 0.5054
+[Optimizer] SGD+Nesterov (StepLR)    | Val Acc: 0.8470 | Val Loss: 0.4635
+[Optimizer] RMSprop (Const)          | Val Acc: 0.8545 | Val Loss: 0.4694
+[Optimizer] RMSprop (StepLR)         | Val Acc: 0.8550 | Val Loss: 0.4380
+[Optimizer] Adam (Const)             | Val Acc: 0.8535 | Val Loss: 0.4918
+[Optimizer] Adam (StepLR)            | Val Acc: 0.8535 | Val Loss: 0.4499
+[Regularization] Unregularized Baseline   | Ep=30 | Train Acc=0.9650 | Val Acc=0.7960
+[Regularization] Dropout (p=0.4)          | Ep=30 | Train Acc=0.9225 | Val Acc=0.7970
+[Regularization] L2 Weight Decay (5e-3)   | Ep=30 | Train Acc=0.9658 | Val Acc=0.8000
+[Regularization] Geometric Augmentation   | Ep=30 | Train Acc=0.8125 | Val Acc=0.7795
+  -> Early stop activated at epoch 14
+[Regularization] Combined + EarlyStop     | Ep=14 | Train Acc=0.7283 | Val Acc=0.7515
+[Plain vs Residual MLP] Plain Val Acc=0.8255 | Residual Val Acc=0.8465

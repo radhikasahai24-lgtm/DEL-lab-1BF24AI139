@@ -1,0 +1,19 @@
+[Numerical Gradient Verification]
+  W_xh  relative error: 1.03e-10
+  W_hh  relative error: 6.15e-10
+  W_hy  relative error: 4.49e-11
+  b_h   relative error: 3.88e-10
+  b_y   relative error: 4.58e-12
+
+Downloading FSDD dataset from https://github.com/Jakobovski/free-spoken-digit-dataset/archive/refs/heads/master.zip ...
+FSDD MFCC Dataset -> Train: (800, 20, 13), Test: (200, 20, 13)
+Epoch 05 | Train Loss: 0.1361 | Test Acc: 0.9750
+Epoch 10 | Train Loss: 0.0117 | Test Acc: 0.9900
+Epoch 15 | Train Loss: 0.0023 | Test Acc: 0.9900
+Epoch 20 | Train Loss: 0.0056 | Test Acc: 0.7800
+Epoch 25 | Train Loss: 0.0006 | Test Acc: 0.9900
+Epoch 30 | Train Loss: 0.0971 | Test Acc: 0.9950
+Epoch 35 | Train Loss: 0.0009 | Test Acc: 1.0000
+Epoch 40 | Train Loss: 0.0001 | Test Acc: 1.0000
+Epoch 45 | Train Loss: 0.0279 | Test Acc: 1.0000
+Peak Test Accuracy: 1.0000

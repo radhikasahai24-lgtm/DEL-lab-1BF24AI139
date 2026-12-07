@@ -1,0 +1,7 @@
+Execution Device: cpu
+[Plain CNN (No BN, No Aug)] Final Test Acc: 0.4450
+[Plain CNN (BN + Aug)] Final Test Acc: 0.6100
+[Residual CNN (BN + Aug)] Final Test Acc: 0.6280
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to C:\Users\krupa/.cache\torch\hub\checkpoints\resnet18-f37072fd.pth
+[Transfer Learning] Frozen Feature Extraction Final Acc: 0.7000
+[Transfer Learning] Partial Fine-Tuning Final Acc: 0.8290
